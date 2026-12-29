@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <h1>A security- and privacy-first operating system, built from scratch.</h1>
+  <p>ThomOS is written in Rust for x86_64. Every driver and service runs as its own isolated program, devices are boxed in by the IOMMU, and the disk is designed so that what's on it can't be proven. It's being built by one person directing a team of AI agents.</p>
+  <p class="status">Status: early and experimental. It boots to a desktop in a virtual machine; real hardware is next.</p>
+</section>
+{% set blog = get_section(path="blog/_index.md") %}
+<section>
+  <h2>Latest posts</h2>
+  <ul class="posts">
+  {% for page in blog.pages | slice(end=5) %}
+    <li><a href="{{ page.permalink }}">{{ page.title }}</a> <time>{{ page.date | date(format="%-d %B %Y") }}</time></li>
+  {% endfor %}
+  </ul>
+</section>
+{% endblock content %}

@@ -1,0 +1,15 @@
+base_url = "https://thomos.co.uk"
+title = "ThomOS"
+description = "Building a security- and privacy-first operating system from scratch, in Rust, with a team of AI agents."
+default_language = "en"
+compile_sass = false
+build_search_index = false
+generate_feeds = true
+feed_filenames = ["atom.xml"]
+
+[markdown]
+highlight_code = true
+smart_punctuation = true
+
+[extra]
+author = "Tom"

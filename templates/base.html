@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ config.title }}{% endblock title %}</title>
+  <meta name="description" content="{% block description %}{{ config.description }}{% endblock description %}">
+  <link rel="alternate" type="application/atom+xml" title="ThomOS blog" href="{{ get_url(path='atom.xml', trailing_slash=false) }}">
+  <link rel="stylesheet" href="{{ get_url(path='style.css', trailing_slash=false) }}">
+  <!-- No analytics, no trackers, no third-party scripts. -->
+</head>
+<body>
+  <header class="site">
+    <a class="brand" href="{{ config.base_url }}"><span class="thom">Thom</span><span class="os">OS</span></a>
+    <nav>
+      <a href="{{ get_url(path='blog') }}">Blog</a>
+      <a href="{{ get_url(path='atom.xml', trailing_slash=false) }}">Feed</a>
+    </nav>
+  </header>
+  <main>
+    {% block content %}{% endblock content %}
+  </main>
+  <footer class="site">
+    <p>ThomOS is an experimental research project. Nothing here is a security claim until it has been independently reviewed.</p>
+    <p>This site uses no cookies, analytics or trackers. &copy; Tom.</p>
+  </footer>
+</body>
+</html>
