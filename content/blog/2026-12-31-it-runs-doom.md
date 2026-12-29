@@ -11,7 +11,9 @@ We called it Toom.
 
 ## Why bother?
 
-Partly because it's tradition. But it's also a genuinely good test. Doom needs almost everything an ordinary app needs: a window to draw in, the keyboard, a clock, and a file to read its levels from. If Doom works properly, a lot of other things probably will too.
+Honestly? Because my best mate asked "does it run Doom?", half joking. Once someone asks that, you don't really have a choice.
+
+It's also tradition. But it turned out to be a genuinely good test too. Doom needs almost everything an ordinary app needs: a window to draw in, the keyboard, a clock, and a file to read its levels from. If Doom works properly, a lot of other things probably will too.
 
 It also gave me a chance to test something I care about: can a 30-year-old program written in C, with no idea that ThomOS exists, run on it safely?
 
