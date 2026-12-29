@@ -2,7 +2,6 @@
 title = "From idea to a working desktop in five weeks"
 date = 2026-12-23
 description = "How one person and a team of AI agents got an operating system from nothing to a desktop that browses a real disk, and what went wrong along the way."
-draft = true
 +++
 
 The ThomOS repository was created on 22 November. Today, 23 December, I approved the first build that met what I'd set as the MVP: boot to a desktop, use the mouse and keyboard, browse folders and open a text file from a real disk. A month and a day.
