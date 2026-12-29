@@ -2,7 +2,6 @@
 title = "Running a studio where every employee is an AI"
 date = 2026-12-29
 description = "How ThomOS is being built: one person making the decisions, and a team of AI agents writing, reviewing and testing the code."
-draft = true
 +++
 
 People keep asking the obvious question, so here's the answer: yes, AI writes the code for ThomOS. Almost all of it. What I want to explain is what that actually looks like day to day, and what my job is in it.
