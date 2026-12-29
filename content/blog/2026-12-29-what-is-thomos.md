@@ -2,7 +2,6 @@
 title = "What ThomOS is, and why I'm building it"
 date = 2026-12-29
 description = "A security- and privacy-first operating system, written from scratch in Rust, built by one person and a team of AI agents."
-draft = true
 +++
 
 A month ago ThomOS was an idea. Today it boots to a desktop with my own wallpaper, opens files from a real disk, runs Doom in a sandbox, and has three different desktop layouts you can switch between in Settings. It's still early and very experimental, but it's real, so it felt like the right time to start writing about it.
