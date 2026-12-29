@@ -1,11 +1,11 @@
 +++
 title = "It runs Doom (in a sandbox)"
-date = 2026-12-31
+date = 2026-12-26
 description = "Every new system has to run Doom eventually. Here's how a 30-year-old C game ended up running on ThomOS, and why it was a better test than it sounds."
 draft = true
 +++
 
-There's an unwritten rule that any new computer, operating system, calculator or smart fridge must eventually run Doom. On Boxing Day it was ThomOS's turn.
+There's an unwritten rule that any new computer, operating system, calculator or smart fridge must eventually run Doom. Today, Boxing Day, it was ThomOS's turn.
 
 We called it Toom.
 
@@ -32,8 +32,6 @@ The important part is what Toom is allowed to do. It runs as its own isolated pr
 
 Nothing else. It can't see your other files, other programs' windows, the disk directly or anything else. If there were a bug in 30-year-old C code (and there almost certainly is one somewhere), the damage stays inside that one sandbox.
 
-These days it's launched as a proper ThomOS app bundle, the first real app to use the app framework.
-
 ## The legal bit
 
 The Doom engine is free software. The levels, sounds and graphics in the original game are not. I own the game, so I can play my copy, but it's never committed to the repository or built into anything shared. The automated tests use Freedoom instead, a free replacement for Doom's game data made by volunteers.
@@ -44,11 +42,11 @@ It booted, it played, and it was sluggish. QEMU was emulating every instruction 
 
 The other problem was more interesting. Every so often a direction would stick: let go of the left arrow and you'd keep turning. That's the classic symptom of a lost "key released" event. The game thought the key was still held because the message saying otherwise never arrived.
 
-The fix was in ThomOS's keyboard path, not in Doom, which means every future app gets it. Then the independent review found a subtler version of the same bug: under heavy load, a "release everything" message could be overtaken by a key press that came after it, so Shift could appear to still be held for the next letter. That's fixed too, with tests for exactly those cases.
+The fix belongs in ThomOS's keyboard path, not in Doom, which means every future app will get it. That's being worked on now.
 
 ## The result
 
-My registered copy of Doom, in a window on my lake wallpaper, with the ThomOS title bar along the bottom saying "Toom · built in", and a desktop icon I'm unreasonably pleased with. I played through the first two levels. My kills were respectable. My time was not. We don't talk about the secrets.
+My registered copy of Doom, in a window on my lake wallpaper, with the ThomOS title bar along the bottom saying "Toom · built in", and a desktop icon I'm unreasonably pleased with. I spent the evening playing it. My health took a beating. We don't talk about the secrets.
 
 It doesn't have sound yet, because ThomOS doesn't have a sound driver yet. That's coming.
 

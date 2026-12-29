@@ -1,11 +1,11 @@
 +++
 title = "From idea to a working desktop in five weeks"
-date = 2026-12-30
+date = 2026-12-23
 description = "How one person and a team of AI agents got an operating system from nothing to a desktop that browses a real disk, and what went wrong along the way."
 draft = true
 +++
 
-The ThomOS repository was created on 22 November. On 23 December I approved the first build that met what I'd set as the MVP: boot to a desktop, use the mouse and keyboard, browse folders and open a text file from a real disk. A month and a day.
+The ThomOS repository was created on 22 November. Today, 23 December, I approved the first build that met what I'd set as the MVP: boot to a desktop, use the mouse and keyboard, browse folders and open a text file from a real disk. A month and a day.
 
 This post is about how that happened, because the how is the unusual part.
 
@@ -42,9 +42,9 @@ Every change runs through a long set of automated checks: build the system, boot
 Things that went wrong, in roughly the order they went wrong:
 
 - **Timing tests failed at random** because they measured real time on a laptop that was also doing three other things. The fix was to run timed tests on the virtual machine's own clock, so they measure instructions, not wall time.
-- **The laptop overheated.** Thermal pads didn't fix it; repasting did.
-- **The disk filled up.** Twice. Every test run was keeping about 18 GB of evidence. Now it keeps logs and hashes only.
-- **Seven test runs started at once** and none of them finished for three hours, because the jobs interleaved. Now at most two run at a time.
+- **The laptop overheated**, throttled, and knocked out the timing tests along with it.
+- **Test logs written to disk stalled the boots** they were recording. They now go to memory instead.
+- **Runs took an hour** when they used to take twenty minutes, until the tests were spread properly across the runners.
 
 None of this is glamorous, but it's the difference between "it worked once" and "it works every time".
 
@@ -56,10 +56,8 @@ They're less good at knowing when to stop. Left alone, a small change grows into
 
 ## Where it is now
 
-Since the MVP, the pace has picked up a lot. In the week after Christmas, the desktop got its real design: my wallpaper, proper fonts, windows with their controls along the bottom, three complete layouts (including Windows-style and Mac-style ones), and a Settings app to switch between them. The storage, key management and unlock work for the layered unlock is well under way.
+The MVP is done, and the next phase has already started. Today I made the decisions on the desktop's real design (my wallpaper, proper fonts, windows with their controls along the bottom, and themes), and on how disk writes will work. The design for the layered unlock is close to agreed, and its crypto core has just gone in.
 
 It's still a research project. It runs in a virtual machine; real hardware is next. And none of it is a security claim until people who do this professionally have reviewed it.
-
-Next post: the afternoon we got Doom running.
 
 Tom
