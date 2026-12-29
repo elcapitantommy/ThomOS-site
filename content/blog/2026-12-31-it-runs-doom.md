@@ -2,7 +2,6 @@
 title = "It runs Doom (in a sandbox)"
 date = 2026-12-26
 description = "Every new system has to run Doom eventually. Here's how a 30-year-old C game ended up running on ThomOS, and why it was a better test than it sounds."
-draft = true
 +++
 
 There's an unwritten rule that any new computer, operating system, calculator or smart fridge must eventually run Doom. Today, Boxing Day, it was ThomOS's turn.
