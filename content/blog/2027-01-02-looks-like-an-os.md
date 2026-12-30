@@ -23,7 +23,9 @@ Lock works properly now too. It takes you back to the login, like Windows does, 
 
 <!-- SCREENSHOT 2: the desktop in the ThomOS layout, with a window or two open -->
 
-Some of the choices are a bit unusual, so here's the thinking:
+What I wanted from the default layout was something that feels unique to ThomOS, but is still instantly recognisable and easy to use. You should be able to sit down at it for the first time and know what to do: a taskbar, windows, a menu button. The differences are in the details, not in anything you'd have to learn.
+
+Some of those details are a bit unusual, so here's the thinking:
 
 - **Window controls along the bottom.** Each window's title bar sits at its bottom edge, with one small icon at the bottom right that opens up into minimise, maximise and close. The controls you use most end up near the taskbar, where your pointer already is.
 - **The ensō.** The brush circle is my artwork, and it's in the taskbar as the main menu button. In Zen it stands for a moment of clarity, and also for imperfection. It felt right for this.
