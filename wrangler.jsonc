@@ -1,9 +1,15 @@
 {
-  // Cloudflare Workers static-assets site. Zola builds into ./public.
+  // Cloudflare Workers site. Zola builds the pages into ./public; the Worker
+  // in src/worker.js only answers /api/status (see the comment there).
+  // Secret (set in the Cloudflare dashboard, never in this repo): GITHUB_TOKEN,
+  // a fine-grained, read-only token for elcapitantommy/ThomOS.
   "name": "thomos-site",
+  "main": "src/worker.js",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./public",
-    "not_found_handling": "404-page"
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
   }
 }

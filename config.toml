@@ -13,3 +13,6 @@ smart_punctuation = true
 
 [extra]
 author = "Tom"
+# One line for the status panel on the home page. Change it when something lands.
+milestone = "Latest: double click to open, and the lake in every theme."
+started = "2026-11-22"
